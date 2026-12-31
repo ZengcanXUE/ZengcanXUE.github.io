@@ -1,0 +1,9 @@
+@article{ZHANG202672,
+author = {张越 and 鲍贤清 and 薛增灿 and others},
+title = {逆向工程教学中初中生设计思维的发展特征研究——基于过程挖掘的分析方法},
+journal = {上海教育科研},
+number = {12},
+pages = {72-82},
+year = {2026},
+doi = {10.16194/j.cnki.31-1059/g4.2026.12.010},
+}
